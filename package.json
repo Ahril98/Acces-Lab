@@ -1,0 +1,17 @@
+{
+  "name": "escanerqr",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "test": "electron ."
+  },
+  "keywords": [],
+  "author": "Ahmed",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "electron": "^39.2.3",
+    "electron-packager": "^17.1.2",
+    "html5-qrcode": "^2.3.8"
+  }
+}

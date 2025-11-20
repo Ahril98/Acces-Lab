@@ -1,0 +1,4 @@
+node_modules
+EscanerQR-win32-x64
+.vscode
+*.exe
